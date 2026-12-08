@@ -76,9 +76,17 @@
   <text x="22" y="146" fill="#FF79C6" font-family="monospace" font-size="13">▸</text><text x="43" y="146" fill="#F8F8F2" font-family="monospace" font-size="13">Building · Learning · Exploring</text>
 </g>
 <g>
-  <text x="375" y="105" fill="#BD93F9" font-family="monospace" font-size="51" font-weight="700">VIVAAN SINGH</text>
-  <rect x="856" y="67" width="13" height="42" rx="2" fill="#BD93F9">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  <defs>
+    <clipPath id="nameTypingClip">
+      <rect x="370" y="48" width="0" height="68">
+        <animate attributeName="width" values="0;0;465;465;0" keyTimes="0;.04;.48;.84;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="375" y="105" fill="#BD93F9" font-family="monospace" font-size="51" font-weight="700" clip-path="url(#nameTypingClip)">VIVAAN SINGH</text>
+  <rect x="375" y="67" width="12" height="42" rx="2" fill="#BD93F9">
+    <animate attributeName="x" values="375;375;835;835;375" keyTimes="0;.04;.48;.84;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/>
   </rect>
   <rect x="378" y="121" width="510" height="3" rx="2" fill="url(#glow)"/>
   <text x="378" y="157" fill="#8BE9FD" font-family="monospace" font-size="24" font-weight="700">ECSE  |  VIT CHENNAI</text>
