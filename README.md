@@ -104,11 +104,3 @@ An intelligent cooling system combining analog electronics with embedded softwar
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vivaan-singh-23)
 
 ---
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vivaan-singh-23&show_icons=true&theme=github_dark" />
-</p>
