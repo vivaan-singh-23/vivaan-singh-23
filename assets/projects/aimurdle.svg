@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" role="img" aria-label="AIMurdle project card">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20212B"/><stop offset="1" stop-color="#20212B"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FF79C6"/><stop offset="1" stop-color="#BD93F9"/></linearGradient>
- <radialGradient id="moon"><stop stop-color="#BD93F9" stop-opacity=".22"/><stop offset="1" stop-color="#BD93F9" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#20212B"/><stop offset="1" stop-color="#171923"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FF79C6" stop-opacity=".05"/><stop offset=".5" stop-color="#FF79C6" stop-opacity=".20"/><stop offset="1" stop-color="#FF79C6" stop-opacity=".03"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
-<rect width="520" height="220" rx="16" fill="url(#bg)"/>
-<rect x="1" y="1" width="518" height="218" rx="15" fill="none" stroke="#44475A" stroke-width="1.5"/>
-<path d="M0 184 Q100 150 190 184 T380 180 T520 168 V220 H0Z" fill="#282A36" opacity=".72"/>
-<path d="M0 193 Q100 166 190 193 T380 188 T520 178" fill="none" stroke="#BD93F9" stroke-opacity=".28" stroke-width="2"/>
-<circle cx="418" cy="102" r="93" fill="url(#moon)"/>
-<circle cx="418" cy="94" r="48" fill="#BD93F9" opacity=".10"/>
-<g fill="#FF79C6" opacity=".7"><path d="M440 40q-9-9-15 0q7 9 15 0m0 0q8-10 15 0q-7 9-15 0"/><path d="M474 74q-7-8-13 0q6 8 13 0m0 0q7-8 13 0q-6 8-13 0"/></g>
-<g fill="none" stroke="#FF79C6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".9">M390 70 L432 110 L390 150 L348 110 Z M390 94 A16 16 0 1 0 390 126 A16 16 0 1 0 390 94</g>
-<path d="M466 178l10-15 9 15m-18 0h19" fill="none" stroke="#BD93F9" stroke-width="2" opacity=".5"/>
-<rect x="0" y="0" width="6" height="220" rx="3" fill="url(#accent)"/>
-<g><circle cx="27" cy="27" r="5" fill="#FF79C6"/><circle cx="45" cy="27" r="5" fill="#F1FA8C"/><circle cx="63" cy="27" r="5" fill="#50FA7B"/></g>
-<text x="84" y="31" fill="#A9B1D6" font-family="monospace" font-size="11">~/projects/mystery</text>
-<text x="28" y="83" fill="#FF79C6" font-family="Arial,sans-serif" font-size="27" font-weight="700">AIMurdle</text>
-<text x="29" y="108" fill="#A9B1D6" font-family="monospace" font-size="10" letter-spacing="1">AI MURDER MYSTERY WEB GAME</text>
-<text x="29" y="140" fill="#F8F8F2" font-family="Arial,sans-serif" font-size="13">A team-based browser mystery with shared clues</text>
-<text x="29" y="160" fill="#F8F8F2" font-family="Arial,sans-serif" font-size="13">and a full-stack interface for collaborative play.</text>
-<path d="M28 178 H490" stroke="#44475A" stroke-width="1"/>
-<text x="29" y="201" fill="#FF79C6" font-family="monospace" font-size="10">NEXT.JS  /  TAILWIND  /  MONGOOSE</text>
-<text x="490" y="201" fill="#A9B1D6" font-family="monospace" font-size="9" text-anchor="end">EXPLORE ↗</text>
+<rect x="2" y="2" width="516" height="216" rx="16" fill="url(#bg)" stroke="#FF79C6" stroke-width="1.8" stroke-opacity=".9"/>
+<rect x="3" y="3" width="514" height="70" rx="14" fill="url(#shine)"/>
+<path d="M4 72H516" stroke="#FF79C6" stroke-opacity=".35"/>
+<path d="M4 73H516" stroke="#FF79C6" stroke-opacity=".18" filter="url(#glow)"/>
+<g opacity=".22" stroke="#FF79C6" fill="none"><path d="M15 15H505M15 20H505M15 25H505"/></g>
+<rect x="19" y="17" width="38" height="38" rx="9" fill="#171923" stroke="#FF79C6" stroke-opacity=".75"/>
+<text x="38" y="43" text-anchor="middle" fill="#FF79C6" font-family="monospace" font-size="20" font-weight="bold">✦</text>
+<text x="72" y="42" fill="#FF79C6" font-family="monospace" font-size="20" font-weight="700">AIMurdle</text>
+<rect x="390" y="23" width="110" height="24" rx="12" fill="#282A36" stroke="#FF79C6" stroke-opacity=".75"/>
+<text x="445" y="39" text-anchor="middle" fill="#FF79C6" font-family="monospace" font-size="9" letter-spacing=".6">PROJECT</text>
+<text x="20" y="96" fill="#F8F8F2" font-family="monospace" font-size="12">A team-based murder mystery browser game</text>
+<text x="20" y="114" fill="#F8F8F2" font-family="monospace" font-size="12">built with Next.js, Tailwind CSS and Mongoose.</text>
+<rect x="22" y="145" width="69" height="22" rx="11" fill="#282A36" stroke="#FF79C6" stroke-opacity=".42"/><text x="56.5" y="160" text-anchor="middle" fill="#C8CADD" font-family="monospace" font-size="10">Next.js</text><rect x="98" y="145" width="76" height="22" rx="11" fill="#282A36" stroke="#FF79C6" stroke-opacity=".42"/><text x="136" y="160" text-anchor="middle" fill="#C8CADD" font-family="monospace" font-size="10">Tailwind</text><rect x="181" y="145" width="76" height="22" rx="11" fill="#282A36" stroke="#FF79C6" stroke-opacity=".42"/><text x="219" y="160" text-anchor="middle" fill="#C8CADD" font-family="monospace" font-size="10">Mongoose</text><rect x="264" y="145" width="41" height="22" rx="11" fill="#282A36" stroke="#FF79C6" stroke-opacity=".42"/><text x="284.5" y="160" text-anchor="middle" fill="#C8CADD" font-family="monospace" font-size="10">SWR</text>
+<path d="M4 181H516" stroke="#FF79C6" stroke-opacity=".28"/>
+<circle cx="23" cy="199" r="4" fill="#FF79C6"/>
+<text x="35" y="203" fill="#A9B1D6" font-family="monospace" font-size="10">TypeScript</text>
+<text x="500" y="203" text-anchor="end" fill="#A9B1D6" font-family="monospace" font-size="10">VIEW REPO ↗</text>
+<circle cx="488" cy="12" r="1.5" fill="#FF79C6" opacity=".9"/>
+<circle cx="478" cy="15" r="1" fill="#F8F8F2" opacity=".8"/>
 </svg>
