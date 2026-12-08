@@ -4,8 +4,7 @@
 
 **Electrical and Computer Science Engineering Student | VIT Chennai**
 
-Interested in Software Development, Artificial Intelligence,
-Machine Learning and Embedded Systems.
+Interested in Software Development, Artificial Intelligence, Machine Learning and Embedded Systems.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vivaan-singh-23)
 
@@ -84,7 +83,7 @@ A software-based transportation platform designed to make urban commuting smarte
 - Transport disruption simulation.
 - Accessibility-aware and safety-aware routing.
 
-`React` `JavaScript` `APIs`
+`React` `JavaScript` `Node.js` `APIs`
 
 [View Repository](https://github.com/vivaan-singh-23/Smart-Commute)
 
@@ -122,4 +121,3 @@ An intelligent cooling system combining analog electronics with embedded softwar
 [GitHub Repositories](https://github.com/vivaan-singh-23?tab=repositories)
 
 </div>
-
