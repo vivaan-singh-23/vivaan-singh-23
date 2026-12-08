@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<title id="title">Vivaan Singh — Developer Profile</title>
+<desc id="desc">Dracula-themed terminal banner introducing Vivaan Singh, ECSE student at VIT Chennai.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#282A36"/><stop offset="1" stop-color="#20212b"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#BD93F9"/><stop offset="1" stop-color="#8BE9FD"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1000" height="260" rx="18" fill="url(#bg)"/>
+<rect x="2" y="2" width="996" height="256" rx="16" fill="none" stroke="#6272A4" stroke-opacity=".7" stroke-width="2"/>
+<circle cx="855" cy="104" r="74" fill="#BD93F9" opacity=".13" filter="url(#soft)"/>
+<path d="M0 218 Q120 178 235 220 T470 210 T720 218 T1000 198 V260 H0Z" fill="#44475A" opacity=".5"/>
+<path d="M0 235 Q130 205 260 235 T520 228 T780 234 T1000 218" fill="none" stroke="#BD93F9" stroke-opacity=".65" stroke-width="2"/>
+<g transform="translate(38 42)">
+  <rect width="290" height="166" rx="13" fill="#20212b" stroke="#BD93F9" stroke-width="2"/>
+  <path d="M0 38H290" stroke="#44475A"/>
+  <circle cx="22" cy="19" r="5" fill="#FF79C6"/><circle cx="42" cy="19" r="5" fill="#F1FA8C"/><circle cx="62" cy="19" r="5" fill="#50FA7B"/>
+  <text x="82" y="24" fill="#A9B1D6" font-family="monospace" font-size="12">vivaan@dev:~</text>
+  <text x="20" y="67" fill="#50FA7B" font-family="monospace" font-size="14">vivaan@dev:~$</text><text x="153" y="67" fill="#F8F8F2" font-family="monospace" font-size="14">whoami</text>
+  <text x="22" y="98" fill="#BD93F9" font-family="monospace" font-size="13">▸</text><text x="43" y="98" fill="#F8F8F2" font-family="monospace" font-size="13">Vivaan Singh</text>
+  <text x="22" y="122" fill="#8BE9FD" font-family="monospace" font-size="13">▸</text><text x="43" y="122" fill="#F8F8F2" font-family="monospace" font-size="13">ECSE | VIT Chennai</text>
+  <text x="22" y="146" fill="#FF79C6" font-family="monospace" font-size="13">▸</text><text x="43" y="146" fill="#F8F8F2" font-family="monospace" font-size="13">Building · Learning · Exploring</text>
+</g>
+<g>
+  <text x="375" y="105" fill="#BD93F9" font-family="monospace" font-size="51" font-weight="700">VIVAAN SINGH</text>
+  <rect x="378" y="121" width="510" height="3" rx="2" fill="url(#glow)"/>
+  <text x="378" y="157" fill="#8BE9FD" font-family="monospace" font-size="24" font-weight="700">ECSE  |  VIT CHENNAI</text>
+  <text x="378" y="193" fill="#F8F8F2" font-family="monospace" font-size="16">Software Development  ·  AI/ML  ·  Embedded Systems</text>
+  <text x="378" y="224" fill="#A9B1D6" font-family="monospace" font-size="13">Currently exploring ideas and building practical projects.</text>
+</g>
+<path d="M944 32h24v24M32 32H56M32 204v24h24M944 228h24v-24" fill="none" stroke="#BD93F9" stroke-width="2" opacity=".8"/>
+</svg>
