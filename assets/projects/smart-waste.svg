@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190" role="img" aria-label="Smart Waste Management project card">
+  <rect x="1" y="1" width="478" height="188" rx="14" fill="#282A36" stroke="#44475A" stroke-width="2"/>
+  <rect x="1" y="1" width="6" height="188" rx="3" fill="#50FA7B"/>
+  <circle cx="25" cy="25" r="5" fill="#FF79C6"/><circle cx="43" cy="25" r="5" fill="#F1FA8C"/><circle cx="61" cy="25" r="5" fill="#50FA7B"/>
+  <text x="86" y="30" fill="#A9B1D6" font-family="monospace" font-size="11">~/projects/smart-waste-management</text>
+  <text x="24" y="70" fill="#50FA7B" font-family="Arial, sans-serif" font-size="21" font-weight="700">Smart Waste Management</text>
+  <text x="24" y="94" fill="#F8F8F2" font-family="monospace" font-size="10" letter-spacing="1">IoT-BASED WASTE MONITORING</text>
+  <text x="24" y="122" fill="#C8CADD" font-family="Arial, sans-serif" font-size="12">Monitor bin fill levels with ultrasonic sensing and ESP32 data, wit</text>
+  <text x="24" y="139" fill="#C8CADD" font-family="Arial, sans-serif" font-size="12">h a dashboard and collection planning.</text>
+  <path d="M24 153H456" stroke="#44475A"/>
+  <text x="24" y="174" fill="#50FA7B" font-family="monospace" font-size="10">REACT  ·  NODE.JS  ·  ESP32</text>
+  <text x="455" y="174" fill="#A9B1D6" font-family="monospace" font-size="10" text-anchor="end">OPEN ↗</text>
+</svg>
