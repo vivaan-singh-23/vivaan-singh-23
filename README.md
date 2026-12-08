@@ -8,6 +8,8 @@ Interested in Software Development, Artificial Intelligence, Machine Learning an
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vivaan-singh-23)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivaan-singh-621944386/)
+
 </div>
 
 ---
