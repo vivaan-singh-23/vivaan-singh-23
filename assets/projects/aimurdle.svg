@@ -1,13 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190" role="img" aria-label="AIMurdle project card">
-  <rect x="1" y="1" width="478" height="188" rx="14" fill="#282A36" stroke="#44475A" stroke-width="2"/>
-  <rect x="1" y="1" width="6" height="188" rx="3" fill="#FF79C6"/>
-  <circle cx="25" cy="25" r="5" fill="#FF79C6"/><circle cx="43" cy="25" r="5" fill="#F1FA8C"/><circle cx="61" cy="25" r="5" fill="#50FA7B"/>
-  <text x="86" y="30" fill="#A9B1D6" font-family="monospace" font-size="11">~/projects/aimurdle</text>
-  <text x="24" y="70" fill="#FF79C6" font-family="Arial, sans-serif" font-size="21" font-weight="700">AIMurdle</text>
-  <text x="24" y="94" fill="#F8F8F2" font-family="monospace" font-size="10" letter-spacing="1">AI MURDER MYSTERY WEB GAME</text>
-  <text x="24" y="122" fill="#C8CADD" font-family="Arial, sans-serif" font-size="12">A full-stack, team-based browser game built with Next.js, Tailwind </text>
-  <text x="24" y="139" fill="#C8CADD" font-family="Arial, sans-serif" font-size="12">CSS, Mongoose and SWR.</text>
-  <path d="M24 153H456" stroke="#44475A"/>
-  <text x="24" y="174" fill="#FF79C6" font-family="monospace" font-size="10">NEXT.JS  ·  TAILWIND  ·  MONGOOSE</text>
-  <text x="455" y="174" fill="#A9B1D6" font-family="monospace" font-size="10" text-anchor="end">OPEN ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="210" viewBox="0 0 500 210" role="img" aria-label="AIMurdle project card">
+  <defs>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#282A36"/><stop offset="1" stop-color="#20212B"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FF79C6" stop-opacity=".9"/><stop offset="1" stop-color="#FF79C6" stop-opacity="0"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="15"/></filter>
+  </defs>
+  <rect x="1" y="1" width="498" height="208" rx="17" fill="url(#cardbg)" stroke="#44475A" stroke-width="2"/>
+  <circle cx="416" cy="108" r="64" fill="#FF79C6" opacity=".09" filter="url(#glow)"/>
+  <path d="M18 18h24M18 18v24M482 168v24h-24" stroke="#FF79C6" stroke-width="1.5" opacity=".55" fill="none"/>
+  <rect x="1" y="1" width="5" height="208" rx="2.5" fill="#FF79C6"/>
+  <circle cx="27" cy="26" r="5" fill="#FF79C6"/><circle cx="45" cy="26" r="5" fill="#F1FA8C"/><circle cx="63" cy="26" r="5" fill="#50FA7B"/>
+  <text x="85" y="30" fill="#A9B1D6" font-family="monospace" font-size="11">~/projects/aimurdle</text>
+  <text x="25" y="76" fill="#FF79C6" font-family="Arial,sans-serif" font-size="23" font-weight="700">AIMurdle</text>
+  <text x="25" y="101" fill="#F8F8F2" font-family="monospace" font-size="10" letter-spacing=".8">AI MURDER MYSTERY WEB GAME</text>
+  <text x="25" y="132" fill="#D5D7E4" font-family="Arial,sans-serif" font-size="12.5">A team-based browser mystery built with</text>
+  <text x="25" y="150" fill="#D5D7E4" font-family="Arial,sans-serif" font-size="12.5">Next.js, Tailwind CSS, Mongoose and SWR.</text>
+  <path d="M25 168H475" stroke="#44475A"/>
+  <text x="25" y="190" fill="#FF79C6" font-family="monospace" font-size="10">NEXT.JS  ·  TAILWIND  ·  MONGOOSE</text>
+  <g opacity=".9"><path d="M410 80 445 108 410 136 375 108Z" fill="none" stroke="#FF79C6" stroke-width="3"/><circle cx="410" cy="108" r="12" fill="none" stroke="#FF79C6" stroke-width="3"/><path d="M410 80V68M445 108h12M410 136v12M375 108h-12" stroke="#FF79C6" stroke-width="2"/></g>
+  <text x="474" y="190" fill="#A9B1D6" font-family="monospace" font-size="9" text-anchor="end">VIEW ↗</text>
 </svg>
