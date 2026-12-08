@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # VIVAAN SINGH
@@ -123,4 +122,4 @@ An intelligent cooling system combining analog electronics with embedded softwar
 [GitHub Repositories](https://github.com/vivaan-singh-23?tab=repositories)
 
 </div>
-```
+
