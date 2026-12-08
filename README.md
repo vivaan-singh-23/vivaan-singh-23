@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="header.png" width="100%" alt="Vivaan Singh - Developer Profile"/>
+</p>
+
 # VIVAAN SINGH
 
 **Electrical and Computer Science Engineering Student | VIT Chennai**
