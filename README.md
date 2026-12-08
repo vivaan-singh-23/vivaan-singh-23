@@ -37,52 +37,39 @@ I'm an ECSE student interested in building practical technology solutions throug
 
 ---
 
+
 ## Selected Projects
 
-### 01. Smart Waste Management System
-**IoT-Based Waste Monitoring & Route Optimization**
-
-A waste monitoring system designed to track bin fill levels and improve collection efficiency.
-
-- Ultrasonic sensor-based fill-level detection.
-- ESP32-based wireless data transmission.
-- Dashboard for monitoring bin status.
-- Alerts when bins reach 80% capacity.
-- Collection route optimization.
-
-*Tech Stack: React, Node.js, Express, ESP32, HC-SR04*
-
-### 02. SmartCommute
-**Intelligent Multi-Modal Transportation System**
-
-A software-based platform designed to make urban commuting smarter and more efficient.
-
-- Multi-modal route comparison.
-- Commute cost and savings analysis.
-- Smart departure window recommendations.
-- Transport disruption simulation.
-- Accessibility-aware and safety-aware routing.
-
-*Tech Stack: React, JavaScript, Node.js, APIs*
-
-[View Repository](https://github.com/vivaan-singh-23/Smart-Commute)
-
-### 03. ThermaSense
-**Intelligent Thermal Management & Predictive Cooling System**
-
-An intelligent cooling system combining analog electronics with embedded software.
-
-- NTC thermistor-based temperature sensing.
-- Analog temperature control using LM318 and NE555.
-- ESP32-based monitoring and control.
-- Temperature trend analysis and predictive cooling.
-- Planned real-time dashboard and fault detection.
-
-*Tech Stack: ESP32, Embedded C, LM318, NE555, IoT*
-
-[View Repository](https://github.com/vivaan-singh-23/thermasense)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/vivaan-singh-23/Smart-Commute">
+        <img src="assets/projects/smartcommute.svg" width="100%" alt="SmartCommute"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/vivaan-singh-23/smart-waste-management-system">
+        <img src="assets/projects/smart-waste.svg" width="100%" alt="Smart Waste Management"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/vivaan-singh-23/thermasense">
+        <img src="assets/projects/thermasense.svg" width="100%" alt="ThermaSense"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/CraxCurl/MurderMystery">
+        <img src="assets/projects/aimurdle.svg" width="100%" alt="AIMurdle"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
+
+
 
 ## Areas of Interest
 
