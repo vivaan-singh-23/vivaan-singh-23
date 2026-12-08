@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./vivaan-dracula-header.svg" width="100%" alt="Vivaan Singh - Developer Profile"/>
+</p>
+
+<p align="center">
   <img src="header.png" width="100%" alt="Vivaan Singh - Developer Profile"/>
 </p>
 
