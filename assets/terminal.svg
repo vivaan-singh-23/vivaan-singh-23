@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title desc">
+  <title id="title">About Vivaan Singh</title>
+  <desc id="desc">A Dracula-themed terminal card introducing Vivaan Singh, an ECSE student at VIT Chennai interested in software development, AI and machine learning, and embedded systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#282A36"/>
+      <stop offset="1" stop-color="#343746"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#BD93F9"/>
+      <stop offset="1" stop-color="#8BE9FD"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="308" rx="18" fill="url(#bg)" stroke="#6272A4" stroke-width="2"/>
+  <path d="M1 62H999" stroke="#44475A" stroke-width="2"/>
+  <circle cx="31" cy="31" r="8" fill="#FF79C6"/>
+  <circle cx="59" cy="31" r="8" fill="#F1FA8C"/>
+  <circle cx="87" cy="31" r="8" fill="#50FA7B"/>
+  <text x="122" y="38" fill="#A9B1D6" font-family="monospace" font-size="17">vivaan@github: ~/about</text>
+  <text x="42" y="112" fill="#50FA7B" font-family="monospace" font-size="21">vivaan@dev</text>
+  <text x="181" y="112" fill="#BD93F9" font-family="monospace" font-size="21">:~$</text>
+  <text x="231" y="112" fill="#F8F8F2" font-family="monospace" font-size="21">whoami</text>
+  <text x="42" y="164" fill="#BD93F9" font-family="monospace" font-size="25" font-weight="700">Vivaan Singh</text>
+  <text x="42" y="198" fill="#8BE9FD" font-family="monospace" font-size="17">ECSE Student  |  VIT Chennai</text>
+  <text x="42" y="244" fill="#F8F8F2" font-family="monospace" font-size="16">Interested in building practical things with:</text>
+  <g font-family="monospace" font-size="16" font-weight="600">
+    <rect x="42" y="263" width="205" height="30" rx="7" fill="#44475A"/>
+    <text x="56" y="284" fill="#BD93F9">Software Development</text>
+    <rect x="259" y="263" width="105" height="30" rx="7" fill="#44475A"/>
+    <text x="274" y="284" fill="#FF79C6">AI / ML</text>
+    <rect x="376" y="263" width="178" height="30" rx="7" fill="#44475A"/>
+    <text x="391" y="284" fill="#8BE9FD">Embedded Systems</text>
+  </g>
+  <path d="M610 96h330M610 96v155M610 251h330" fill="none" stroke="url(#line)" stroke-width="2" opacity=".75"/>
+  <text x="650" y="145" fill="#F8F8F2" font-family="monospace" font-size="19">const interests = [</text>
+  <text x="676" y="181" fill="#BD93F9" font-family="monospace" font-size="17">"software",</text>
+  <text x="676" y="213" fill="#FF79C6" font-family="monospace" font-size="17">"AI / ML",</text>
+  <text x="676" y="245" fill="#8BE9FD" font-family="monospace" font-size="17">"embedded"</text>
+  <text x="650" y="278" fill="#F8F8F2" font-family="monospace" font-size="19">];</text>
+</svg>
