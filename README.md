@@ -1,28 +1,14 @@
-<div align="center">
-
 # VIVAAN SINGH
 
 **Electrical and Computer Science Engineering Student | VIT Chennai**
 
-Interested in Software Development, Artificial Intelligence, Machine Learning and Embedded Systems.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vivaan-singh-23)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivaan-singh-621944386/)
-
-</div>
+Interested in software development, artificial intelligence, machine learning and embedded systems.
 
 ---
 
-## About Me
+## About
 
-I'm an Electrical and Computer Science Engineering student at **VIT Chennai**, interested in building practical solutions through software and engineering.
-
-- Exploring software development and problem-solving.
-- Interested in Artificial Intelligence and Machine Learning.
-- Working with embedded systems and IoT.
-- Enjoy building projects that connect technology with real-world applications.
-- Always learning and experimenting with new technologies.
+I'm an ECSE student interested in building practical technology solutions through software and engineering. I enjoy exploring new technologies, solving problems and working on projects that connect software with real-world applications.
 
 ---
 
@@ -56,28 +42,22 @@ I'm an Electrical and Computer Science Engineering student at **VIT Chennai**, i
 ## Selected Projects
 
 ### 01. Smart Waste Management System
-
 **IoT-Based Waste Monitoring & Route Optimization**
 
-A real-time waste monitoring system designed to track dustbin fill levels and improve garbage collection efficiency.
+A waste monitoring system designed to track bin fill levels and improve collection efficiency.
 
 - Ultrasonic sensor-based fill-level detection.
 - ESP32-based wireless data transmission.
-- Interactive dashboard with map visualization.
-- Alerts when bins cross 80% capacity.
-- Optimized garbage collection routes.
+- Dashboard for monitoring bin status.
+- Alerts when bins reach 80% capacity.
+- Collection route optimization.
 
-`React` `Node.js` `Express` `ESP32` `HC-SR04`
-
-*Prototype uses in-memory storage; MongoDB is planned for production.*
-
----
+*Tech Stack: React, Node.js, Express, ESP32, HC-SR04*
 
 ### 02. SmartCommute
-
 **Intelligent Multi-Modal Transportation System**
 
-A software-based transportation platform designed to make urban commuting smarter and more efficient.
+A software-based platform designed to make urban commuting smarter and more efficient.
 
 - Multi-modal route comparison.
 - Commute cost and savings analysis.
@@ -85,14 +65,11 @@ A software-based transportation platform designed to make urban commuting smarte
 - Transport disruption simulation.
 - Accessibility-aware and safety-aware routing.
 
-`React` `JavaScript` `Node.js` `APIs`
+*Tech Stack: React, JavaScript, Node.js, APIs*
 
 [View Repository](https://github.com/vivaan-singh-23/Smart-Commute)
 
----
-
 ### 03. ThermaSense
-
 **Intelligent Thermal Management & Predictive Cooling System**
 
 An intelligent cooling system combining analog electronics with embedded software.
@@ -101,16 +78,17 @@ An intelligent cooling system combining analog electronics with embedded softwar
 - Analog temperature control using LM318 and NE555.
 - ESP32-based monitoring and control.
 - Temperature trend analysis and predictive cooling.
-- Real-time monitoring dashboard and fault detection.
+- Planned real-time dashboard and fault detection.
 
-`ESP32` `Embedded C` `LM318` `NE555` `IoT`
+*Tech Stack: ESP32, Embedded C, LM318, NE555, IoT*
+
+[View Repository](https://github.com/vivaan-singh-23/thermasense)
 
 ---
 
 ## Areas of Interest
 
-- Artificial Intelligence
-- Machine Learning
+- Artificial Intelligence & Machine Learning
 - Software Development
 - Embedded Systems
 - Internet of Things
@@ -118,8 +96,7 @@ An intelligent cooling system combining analog electronics with embedded softwar
 
 ---
 
-<div align="center">
+## Connect
 
-[GitHub Repositories](https://github.com/vivaan-singh-23?tab=repositories)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivaan-singh-621944386/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vivaan-singh-23)
