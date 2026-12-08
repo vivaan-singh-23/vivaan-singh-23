@@ -8,9 +8,43 @@
 </defs>
 <rect width="1000" height="260" rx="18" fill="url(#bg)"/>
 <rect x="2" y="2" width="996" height="256" rx="16" fill="none" stroke="#6272A4" stroke-opacity=".7" stroke-width="2"/>
-<circle cx="855" cy="104" r="74" fill="#BD93F9" opacity=".13" filter="url(#soft)">
-  <animate attributeName="opacity" values=".08;.24;.08" dur="4s" repeatCount="indefinite"/>
+<circle cx="914" cy="119" r="61" fill="#FF79C6" opacity=".82">
+  <animate attributeName="opacity" values=".68;.9;.68" dur="5s" repeatCount="indefinite"/>
 </circle>
+<circle cx="914" cy="119" r="70" fill="none" stroke="#BD93F9" stroke-width="2" opacity=".25">
+  <animate attributeName="r" values="66;74;66" dur="5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".1;.35;.1" dur="5s" repeatCount="indefinite"/>
+</circle>
+<!-- Japanese pagoda silhouette framed by the moon -->
+<g fill="#282A36" stroke="#282A36" stroke-linejoin="round">
+  <path d="M875 222H972V229H875Z"/>
+  <path d="M899 222V201H949V222Z"/>
+  <path d="M893 203Q924 192 955 203L965 208Q924 204 883 208Z"/>
+  <path d="M905 198V181H943V198Z"/>
+  <path d="M899 183Q924 174 949 183L957 188Q924 184 891 188Z"/>
+  <path d="M911 178V162H937V178Z"/>
+  <path d="M905 164Q924 155 943 164L950 168Q924 164 898 168Z"/>
+  <path d="M919 158V143H929V158Z"/>
+  <path d="M914 145L924 135L934 145Z"/>
+  <path d="M924 135V125" fill="none" stroke-width="3"/>
+  <path d="M912 222V209H920V222M930 222V209H938V222" fill="#FF79C6" opacity=".45" stroke="none"/>
+</g>
+<g fill="#282A36" opacity=".96">
+  <path d="M855 232Q864 211 870 219Q875 202 881 219Q890 204 895 232Z"/>
+  <path d="M950 234Q960 210 967 222Q974 202 981 234Z"/>
+</g>
+<!-- drifting sakura petals -->
+<g fill="#FF79C6">
+  <path d="M0 -5C4 -8 8 -3 5 1C2 5 -3 4 -4 0C-5 -3 -3 -5 0 -5Z">
+    <animateTransform attributeName="transform" type="translate" values="840 65;820 145;800 225" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 -4C4 -7 7 -2 4 2C1 5 -4 4 -4 0C-4 -2 -2 -4 0 -4Z">
+    <animateTransform attributeName="transform" type="translate" values="900 45;885 130;865 215" dur="7s" begin="-2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 -4C4 -7 7 -2 4 2C1 5 -4 4 -4 0C-4 -2 -2 -4 0 -4Z">
+    <animateTransform attributeName="transform" type="translate" values="970 75;955 150;940 225" dur="9s" begin="-4s" repeatCount="indefinite"/>
+  </path>
+</g>
 <path d="M0 218 Q120 178 235 220 T470 210 T720 218 T1000 198 V260 H0Z" fill="#44475A" opacity=".5"/>
 <path d="M0 235 Q130 205 260 235 T520 228 T780 234 T1000 218" fill="none" stroke="#BD93F9" stroke-opacity=".65" stroke-width="2">
   <animate attributeName="stroke-opacity" values=".35;.85;.35" dur="5s" repeatCount="indefinite"/>
