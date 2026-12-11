@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
 <title id="title">Vivaan Singh — GTA-inspired sunset profile banner</title>
-<desc id="desc">The uploaded tropical sunset with silhouetted palm trees, skyline and glowing horizon, with a restrained developer introduction.</desc>
+<desc id="desc">GTA wallpaper with a restrained developer introduction.</desc>
 <defs>
   <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
     <stop stop-color="#171321" stop-opacity=".88"/>
@@ -16,7 +16,7 @@
   <clipPath id="frame"><rect x="1" y="1" width="998" height="468" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
-  <image href="assets/Neon%20Tropical%20Skyline%20at%20Sunset.png" x="0" y="0" width="1000" height="470" preserveAspectRatio="xMidYMid slice"/>
+  <image href="assets/gta-wallpaper.png" x="0" y="0" width="1000" height="470" preserveAspectRatio="xMidYMid slice"/>
   <rect width="1000" height="470" fill="#171321" opacity=".12"/>
   <rect x="44" y="255" width="590" height="166" rx="15" fill="url(#panel)" stroke="#bd93f9" stroke-opacity=".8" stroke-width="1.5"/>
   <path d="M44 292H634" stroke="#bd93f9" stroke-opacity=".42"/>
