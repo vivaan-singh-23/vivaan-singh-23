@@ -2,12 +2,6 @@
   <img src="vivaan-dracula-header.svg" width="100%" alt="Vivaan Singh - Developer Profile"/>
 </p>
 
-## About
-
-I'm an ECSE student interested in building practical technology solutions through software and engineering. I enjoy exploring new technologies, solving problems and working on projects that connect software with real-world applications.
-
----
-
 ## About Me
 
 <p align="center">
