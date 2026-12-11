@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Vivaan Singh developer terminal introduction">
+  <rect x="1" y="1" width="898" height="298" rx="14" fill="#191A21" stroke="#44475A" stroke-width="2"/>
+  <path d="M1 48H899" stroke="#44475A"/>
+  <circle cx="27" cy="25" r="6" fill="#FF5555"/>
+  <circle cx="49" cy="25" r="6" fill="#F1FA8C"/>
+  <circle cx="71" cy="25" r="6" fill="#50FA7B"/>
+  <text x="450" y="30" fill="#A9B1D6" font-family="monospace" font-size="13" text-anchor="middle">vivaan@github: ~</text>
+
+  <text x="34" y="83" fill="#50FA7B" font-family="monospace" font-size="16">$ whoami</text>
+  <text x="34" y="116" fill="#BD93F9" font-family="Arial, sans-serif" font-size="27" font-weight="700">Vivaan Singh</text>
+  <text x="34" y="143" fill="#F8F8F2" font-family="Arial, sans-serif" font-size="16">ECSE Student  ·  Developer  ·  Tech Enthusiast</text>
+
+  <text x="34" y="185" fill="#50FA7B" font-family="monospace" font-size="16">$ interests --list</text>
+  <text x="54" y="214" fill="#8BE9FD" font-family="monospace" font-size="14">› Software Development</text>
+  <text x="54" y="238" fill="#8BE9FD" font-family="monospace" font-size="14">› Artificial Intelligence &amp; Machine Learning</text>
+  <text x="54" y="262" fill="#8BE9FD" font-family="monospace" font-size="14">› Embedded Systems &amp; IoT</text>
+  <text x="34" y="286" fill="#50FA7B" font-family="monospace" font-size="14">$ building · learning · experimenting <tspan fill="#BD93F9">▌</tspan></text>
+</svg>
