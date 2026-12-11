@@ -7,6 +7,21 @@
   ECSE Student · Developer · Tech Enthusiast
 </p>
 
+<p align="center">
+  I enjoy building practical projects across software and hardware, learning new tools,
+  and turning ideas into working prototypes.
+</p>
+
+<p align="center">
+  <a href="https://github.com/vivaan-singh-23?tab=repositories">Repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vivaan-singh-621944386/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:">Get in touch</a>
+</p>
+
+---
+
 ## Technologies & Tools
 
 **Programming Languages**
@@ -95,7 +110,7 @@
 
 
 
-## Areas of Interest
+## Currently Exploring
 
 - Artificial Intelligence & Machine Learning
 - Software Development
