@@ -69,6 +69,14 @@ I'm an ECSE student interested in building practical technology solutions throug
 
 ---
 
+## Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vivaan-singh-23/vivaan-singh-23/output/github-contribution-grid-snake.svg" alt="Dracula contribution snake animation" width="100%"/>
+</p>
+
+---
+
 
 
 ## Areas of Interest
