@@ -1,10 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vivaan-singh-23/vivaan-singh-23/main/assets/gta-wallpaper.png" width="100%" alt="GTA-inspired profile wallpaper"/>
-</p>
-
-<p align="center">
-  <strong>Vivaan Singh</strong><br/>
-  ECSE Student · Developer · Tech Enthusiast
+  <img src="assets/gta-profile-banner.svg" width="100%" alt="GTA sunset wallpaper with Vivaan Singh's name and developer introduction"/>
 </p>
 
 <p align="center">
