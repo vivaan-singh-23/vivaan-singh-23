@@ -16,8 +16,6 @@
   <a href="https://github.com/vivaan-singh-23?tab=repositories">Repositories</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/vivaan-singh-621944386/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:">Get in touch</a>
 </p>
 
 ---
