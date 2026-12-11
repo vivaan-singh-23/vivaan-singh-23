@@ -1,97 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
-<title id="title">Vivaan Singh — Developer Profile</title>
-<desc id="desc">Dracula-themed terminal banner introducing Vivaan Singh, ECSE student at VIT Chennai.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Vivaan Singh — GTA-inspired sunset profile banner</title>
+<desc id="desc">The uploaded tropical sunset with silhouetted palm trees, skyline and glowing horizon, with a restrained developer introduction.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#282A36"/><stop offset="1" stop-color="#20212b"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#BD93F9"/><stop offset="1" stop-color="#8BE9FD"/></linearGradient>
-  <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#171321" stop-opacity=".88"/>
+    <stop offset="1" stop-color="#21172e" stop-opacity=".74"/>
+  </linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#fff1e8"/><stop offset=".55" stop-color="#ffb6d3"/><stop offset="1" stop-color="#b7eaff"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="frame"><rect x="1" y="1" width="998" height="468" rx="18"/></clipPath>
 </defs>
-<rect width="1000" height="260" rx="18" fill="url(#bg)"/>
-<g opacity=".32" fill="none" stroke="#8BE9FD" stroke-width="1">
-  <path d="M540 -20C585 40 560 95 615 145S700 215 745 280">
-    <animate attributeName="stroke-dasharray" values="2 18;14 10;2 18" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="stroke-opacity" values=".15;.8;.15" dur="5s" repeatCount="indefinite"/>
-  </path>
-  <path d="M710 -20C755 48 725 110 780 165S855 220 900 280">
-    <animate attributeName="stroke-dasharray" values="2 20;15 9;2 20" dur="7s" repeatCount="indefinite"/>
-    <animate attributeName="stroke-opacity" values=".1;.55;.1" dur="7s" repeatCount="indefinite"/>
-  </path>
+<g clip-path="url(#frame)">
+  <image href="assets/Neon%20Tropical%20Skyline%20at%20Sunset.png" x="0" y="0" width="1000" height="470" preserveAspectRatio="xMidYMid slice"/>
+  <rect width="1000" height="470" fill="#171321" opacity=".12"/>
+  <rect x="44" y="255" width="590" height="166" rx="15" fill="url(#panel)" stroke="#bd93f9" stroke-opacity=".8" stroke-width="1.5"/>
+  <path d="M44 292H634" stroke="#bd93f9" stroke-opacity=".42"/>
+  <circle cx="68" cy="274" r="5" fill="#ff79c6"/>
+  <circle cx="87" cy="274" r="5" fill="#f1fa8c"/>
+  <circle cx="106" cy="274" r="5" fill="#50fa7b"/>
+  <text x="339" y="278" text-anchor="middle" fill="#e8d9ef" font-family="monospace" font-size="11" letter-spacing="1.4">VIVAAN / DEVELOPER PROFILE</text>
+  <text x="76" y="337" fill="#50fa7b" font-family="monospace" font-size="13">$ whoami</text>
+  <text x="76" y="382" fill="url(#name)" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" filter="url(#shadow)">Vivaan Singh</text>
+  <text x="78" y="405" fill="#fff8f4" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing=".6">ECSE STUDENT  ·  DEVELOPER  ·  TECH ENTHUSIAST</text>
+  <path d="M660 385H934" stroke="#ffd4d7" stroke-opacity=".72" stroke-width="1.4"/>
+  <circle cx="934" cy="385" r="3" fill="#fff0dc" filter="url(#shadow)">
+    <animate attributeName="opacity" values=".4;1;.4" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="934" y="410" text-anchor="end" fill="#fff0e9" font-family="monospace" font-size="11" letter-spacing="1.6">SOFTWARE  /  AI  /  EMBEDDED</text>
+  <path d="M0 452Q190 430 360 450T720 448T1000 440" fill="none" stroke="#bd93f9" stroke-opacity=".65" stroke-width="1.4"/>
 </g>
-<rect x="2" y="2" width="996" height="256" rx="16" fill="none" stroke="#6272A4" stroke-opacity=".7" stroke-width="2"/>
-<circle cx="914" cy="119" r="61" fill="#FF79C6" opacity=".82">
-  <animate attributeName="opacity" values=".68;.9;.68" dur="5s" repeatCount="indefinite"/>
-</circle>
-<circle cx="914" cy="119" r="70" fill="none" stroke="#BD93F9" stroke-width="2" opacity=".25">
-  <animate attributeName="r" values="66;74;66" dur="5s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values=".1;.35;.1" dur="5s" repeatCount="indefinite"/>
-</circle>
-<!-- Japanese pagoda silhouette framed by the moon -->
-<g fill="#282A36" stroke="#282A36" stroke-linejoin="round">
-  <path d="M875 222H972V229H875Z"/>
-  <path d="M899 222V201H949V222Z"/>
-  <path d="M893 203Q924 192 955 203L965 208Q924 204 883 208Z"/>
-  <path d="M905 198V181H943V198Z"/>
-  <path d="M899 183Q924 174 949 183L957 188Q924 184 891 188Z"/>
-  <path d="M911 178V162H937V178Z"/>
-  <path d="M905 164Q924 155 943 164L950 168Q924 164 898 168Z"/>
-  <path d="M919 158V143H929V158Z"/>
-  <path d="M914 145L924 135L934 145Z"/>
-  <path d="M924 135V125" fill="none" stroke-width="3"/>
-  <path d="M920 125Q924 113 928 125" fill="none" stroke="#282A36" stroke-width="2"/>
-  <path d="M912 222V209H920V222M930 222V209H938V222" fill="#FF79C6" opacity=".45" stroke="none"/>
-</g>
-<g fill="#282A36" opacity=".96">
-  <path d="M855 232Q864 211 870 219Q875 202 881 219Q890 204 895 232Z"/>
-  <path d="M950 234Q960 210 967 222Q974 202 981 234Z"/>
-</g>
-<g fill="none" stroke="#BD93F9" stroke-width="1.5" opacity=".8">
-  <path d="M842 91q-10 -10 -18 0q8 9 18 0Z"><animateTransform attributeName="transform" type="translate" values="0 0;-12 34;-24 68" dur="9s" repeatCount="indefinite"/></path>
-  <path d="M962 77q-10 -10 -18 0q8 9 18 0Z"><animateTransform attributeName="transform" type="translate" values="0 0;-8 42;-16 84" dur="11s" begin="-3s" repeatCount="indefinite"/></path>
-</g>
-<!-- drifting sakura petals -->
-<g fill="#FF79C6">
-  <path d="M0 -5C4 -8 8 -3 5 1C2 5 -3 4 -4 0C-5 -3 -3 -5 0 -5Z">
-    <animateTransform attributeName="transform" type="translate" values="840 65;820 145;800 225" dur="8s" repeatCount="indefinite"/>
-  </path>
-  <path d="M0 -4C4 -7 7 -2 4 2C1 5 -4 4 -4 0C-4 -2 -2 -4 0 -4Z">
-    <animateTransform attributeName="transform" type="translate" values="900 45;885 130;865 215" dur="7s" begin="-2s" repeatCount="indefinite"/>
-  </path>
-  <path d="M0 -4C4 -7 7 -2 4 2C1 5 -4 4 -4 0C-4 -2 -2 -4 0 -4Z">
-    <animateTransform attributeName="transform" type="translate" values="970 75;955 150;940 225" dur="9s" begin="-4s" repeatCount="indefinite"/>
-  </path>
-</g>
-<path d="M0 218 Q120 178 235 220 T470 210 T720 218 T1000 198 V260 H0Z" fill="#44475A" opacity=".5"/>
-<path d="M0 235 Q130 205 260 235 T520 228 T780 234 T1000 218" fill="none" stroke="#BD93F9" stroke-opacity=".65" stroke-width="2">
-  <animate attributeName="stroke-opacity" values=".35;.85;.35" dur="5s" repeatCount="indefinite"/>
-</path>
-<g transform="translate(38 42)">
-  <rect width="290" height="166" rx="13" fill="#20212b" stroke="#BD93F9" stroke-width="2"/>
-  <path d="M0 38H290" stroke="#44475A"/>
-  <circle cx="22" cy="19" r="5" fill="#FF79C6"/><circle cx="42" cy="19" r="5" fill="#F1FA8C"/><circle cx="62" cy="19" r="5" fill="#50FA7B"/>
-  <text x="82" y="24" fill="#A9B1D6" font-family="monospace" font-size="12">vivaan@dev:~</text>
-  <text x="20" y="67" fill="#50FA7B" font-family="monospace" font-size="14">vivaan@dev:~$</text>
-  <text x="153" y="67" fill="#F8F8F2" font-family="monospace" font-size="14">whoami</text>
-  <text x="22" y="98" fill="#BD93F9" font-family="monospace" font-size="13">▸</text><text x="43" y="98" fill="#F8F8F2" font-family="monospace" font-size="13">Vivaan Singh</text>
-  <text x="22" y="122" fill="#8BE9FD" font-family="monospace" font-size="13">▸</text><text x="43" y="122" fill="#F8F8F2" font-family="monospace" font-size="13">ECSE | VIT Chennai</text>
-  <text x="22" y="146" fill="#FF79C6" font-family="monospace" font-size="13">▸</text><text x="43" y="146" fill="#F8F8F2" font-family="monospace" font-size="13">Building · Learning · Exploring</text>
-</g>
-<g>
-  <defs>
-    <clipPath id="nameTypingClip">
-      <rect x="370" y="48" width="0" height="68">
-        <animate attributeName="width" values="0;0;465;465;0" keyTimes="0;.04;.48;.84;1" dur="8s" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
-  </defs>
-  <text x="375" y="105" fill="#BD93F9" font-family="monospace" font-size="51" font-weight="700" clip-path="url(#nameTypingClip)">VIVAAN SINGH</text>
-  <rect x="375" y="67" width="12" height="42" rx="2" fill="#BD93F9">
-    <animate attributeName="x" values="375;375;835;835;375" keyTimes="0;.04;.48;.84;1" dur="8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="378" y="121" width="510" height="3" rx="2" fill="url(#glow)"/>
-  <text x="378" y="157" fill="#8BE9FD" font-family="monospace" font-size="24" font-weight="700">ECSE  |  VIT CHENNAI</text>
-  <text x="378" y="193" fill="#F8F8F2" font-family="monospace" font-size="16">Software Development  ·  AI/ML  ·  Embedded Systems</text>
-  <text x="378" y="224" fill="#A9B1D6" font-family="monospace" font-size="13">Currently exploring ideas and building practical projects.</text>
-</g>
-<path d="M944 32h24v24M32 32H56M32 204v24h24M944 228h24v-24" fill="none" stroke="#BD93F9" stroke-width="2" opacity=".8"/>
+<rect x="1" y="1" width="998" height="468" rx="18" fill="none" stroke="#bd93f9" stroke-opacity=".8" stroke-width="1.5"/>
 </svg>
