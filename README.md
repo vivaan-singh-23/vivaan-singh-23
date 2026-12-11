@@ -8,10 +8,10 @@ I'm an ECSE student interested in building practical technology solutions throug
 
 ---
 
-## Developer Terminal
+## About Me
 
 <p align="center">
-  <img src="assets/vivaan-neon-profile.svg?v=1" width="100%" alt="Vivaan Singh developer terminal introduction"/>
+  <img src="assets/vivaan-sunset-coast.svg?v=1" width="100%" alt="Vivaan Singh developer terminal introduction"/>
 </p>
 
 ## Technologies & Tools
