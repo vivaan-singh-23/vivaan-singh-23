@@ -72,8 +72,8 @@ I'm an ECSE student interested in building practical technology solutions throug
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vivaan-singh-23&show_icons=true&hide_border=true&bg_color=282A36&title_color=BD93F9&icon_color=FF79C6&text_color=F8F8F2" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivaan-singh-23&layout=compact&hide_border=true&bg_color=282A36&title_color=BD93F9&text_color=F8F8F2" alt="Most used languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=vivaan-singh-23&show_icons=true&hide_border=true&bg_color=282A36&title_color=BD93F9&icon_color=FF79C6&text_color=F8F8F2" alt="GitHub stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vivaan-singh-23&layout=compact&hide_border=true&bg_color=282A36&title_color=BD93F9&text_color=F8F8F2" alt="Most used languages"/>
 </p>
 
 <p align="center">
