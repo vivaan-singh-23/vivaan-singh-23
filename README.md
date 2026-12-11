@@ -72,11 +72,7 @@ I'm an ECSE student interested in building practical technology solutions throug
 ## Pac-Man Contribution Arcade
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivaan-singh-23/vivaan-singh-23/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vivaan-singh-23/vivaan-singh-23/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/vivaan-singh-23/vivaan-singh-23/output/pacman-contribution-graph.svg" alt="Pac-Man eating my GitHub contributions" width="100%">
-  </picture>
+  <img src="https://raw.githubusercontent.com/vivaan-singh-23/vivaan-singh-23/output/pacman-contribution-graph-dark.svg?v=2" alt="Pac-Man eating my GitHub contributions" width="100%">
 </p>
 
 <p align="center">
