@@ -2,12 +2,6 @@
   <img src="vivaan-dracula-header.svg" width="100%" alt="Vivaan Singh - Developer Profile"/>
 </p>
 
-## About Me
-
-<p align="center">
-  <img src="assets/vivaan-original-background.svg?v=1" width="100%" alt="Vivaan Singh developer terminal introduction"/>
-</p>
-
 ## Technologies & Tools
 
 **Programming Languages**
