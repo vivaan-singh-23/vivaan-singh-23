@@ -11,7 +11,7 @@
 <path d="M5 68H515M5 179H515" stroke="#BD93F9" stroke-opacity=".35"/>
 <path d="M5 72H515M5 183H515" stroke="#BD93F9" stroke-opacity=".12"/>
 <g stroke="#BD93F9" stroke-opacity=".18" stroke-width="1"><path d="M15 13H505M15 18H505M15 23H505"/></g>
-<g fill="#FF79C6"><circle cx="26" cy="26" r="5"/></g><circle cx="44" cy="26" r="5" fill="#F1FA8C"/><circle cx="62" cy="26" r="5" fill="#50FA7B"/>
+<g fill="#BD93F9"><circle cx="26" cy="26" r="5"/></g><circle cx="44" cy="26" r="5" fill="#BD93F9"/><circle cx="62" cy="26" r="5" fill="#BD93F9"/>
 <rect x="17" y="43" width="35" height="35" rx="8" fill="#171923" stroke="#BD93F9" stroke-opacity=".85"/>
 <text x="34.5" y="67" fill="#BD93F9" font-family="monospace" font-size="19" text-anchor="middle">⌁</text>
 <text x="66" y="67" fill="#BD93F9" font-family="monospace" font-size="20" font-weight="700">ThermaSense</text>
