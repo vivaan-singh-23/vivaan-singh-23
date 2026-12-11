@@ -1,20 +1,3 @@
-<p align="center">
-  <img src="assets/gta-profile-banner.svg" width="100%" alt="GTA sunset wallpaper with Vivaan Singh's name and developer introduction"/>
-</p>
-
-<p align="center">
-  I enjoy building practical projects across software and hardware, learning new tools,
-  and turning ideas into working prototypes.
-</p>
-
-<p align="center">
-  <a href="https://github.com/vivaan-singh-23?tab=repositories">Repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/vivaan-singh-621944386/">LinkedIn</a>
-</p>
-
----
-
 ## Technologies & Tools
 
 **Programming Languages**
@@ -43,7 +26,6 @@
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
 ---
-
 
 ## Selected Projects
 
@@ -100,8 +82,6 @@
 </p>
 
 ---
-
-
 
 ## Currently Exploring
 
