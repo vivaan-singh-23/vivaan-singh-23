@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190" role="img" aria-label="SmartCommute project card">
+  <rect x="1" y="1" width="518" height="188" rx="12" fill="#20212B" stroke="#44475A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="5" height="188" rx="2.5" fill="#BD93F9"/>
+  <text x="26" y="29" fill="#A9B1D6" font-family="Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">MULTI-MODAL COMMUTE PLANNING</text>
+  <text x="494" y="29" fill="#BD93F9" font-family="Arial, sans-serif" font-size="9" font-weight="600" text-anchor="end" letter-spacing=".6">IN DEVELOPMENT</text>
+  <text x="26" y="67" fill="#F8F8F2" font-family="Arial, sans-serif" font-size="21" font-weight="700">SmartCommute</text>
+  <text x="26" y="99" fill="#D8D9E8" font-family="Arial, sans-serif" font-size="12.5">Compare routes, costs and departure windows.</text>
+  <text x="26" y="117" fill="#D8D9E8" font-family="Arial, sans-serif" font-size="12.5">Explore disruptions, accessibility and safer journeys.</text>
+  <text x="26" y="151" fill="#BD93F9" font-family="Arial, sans-serif" font-size="10.5">React  ·  JavaScript  ·  Node.js  ·  Routing</text>
+  <path d="M26 164H494" stroke="#44475A" stroke-width="1"/>
+  <text x="26" y="180" fill="#A9B1D6" font-family="Arial, sans-serif" font-size="9" letter-spacing=".8">SELECTED PROJECT</text>
+  <text x="494" y="180" fill="#BD93F9" font-family="Arial, sans-serif" font-size="10" text-anchor="end">VIEW REPOSITORY  ↗</text>
+</svg>
