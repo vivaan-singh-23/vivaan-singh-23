@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="vivaan-dracula-header.svg" width="100%" alt="Vivaan Singh - Developer Profile"/>
+  <img src="https://raw.githubusercontent.com/vivaan-singh-23/vivaan-singh-23/main/assets/gta-wallpaper.png" width="100%" alt="GTA-inspired profile wallpaper"/>
+</p>
+
+<p align="center">
+  <strong>Vivaan Singh</strong><br/>
+  ECSE Student · Developer · Tech Enthusiast
 </p>
 
 ## Technologies & Tools
