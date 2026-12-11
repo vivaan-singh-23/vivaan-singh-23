@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/gta-profile-banner.png" width="100%" alt="Vivaan Singh - GTA VI Banner"/>
+</p>
+
+<br/>
+
 ## Technologies & Tools
 
 **Programming Languages**
