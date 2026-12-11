@@ -44,24 +44,24 @@ I'm an ECSE student interested in building practical technology solutions throug
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/vivaan-singh-23/Smart-Commute">
-        <img src="assets/projects/smartcommute-v2.svg?v=20261208-3" width="100%" alt="SmartCommute"/>
+        <img src="assets/projects/smartcommute-v2.svg?v=20261211-dracula-1" width="100%" alt="SmartCommute"/>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/vivaan-singh-23/smart-waste-management-system">
-        <img src="assets/projects/smart-waste-v2.svg?v=20261208-3" width="100%" alt="Smart Waste Management"/>
+        <img src="assets/projects/smart-waste-v2.svg?v=20261211-dracula-1" width="100%" alt="Smart Waste Management"/>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/vivaan-singh-23/thermasense">
-        <img src="assets/projects/thermasense-v2.svg?v=20261208-3" width="100%" alt="ThermaSense"/>
+        <img src="assets/projects/thermasense-v2.svg?v=20261211-dracula-1" width="100%" alt="ThermaSense"/>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/CraxCurl/MurderMystery">
-        <img src="assets/projects/aimurdle-v2.svg?v=20261208-3" width="100%" alt="AIMurdle"/>
+        <img src="assets/projects/aimurdle-v2.svg?v=20261211-dracula-1" width="100%" alt="AIMurdle"/>
       </a>
     </td>
   </tr>
